@@ -4,9 +4,75 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      day: tuesday
+      time: "13:15"
+      timezone: Etc/UTC
     open-pull-requests-limit: 5
+    groups:
+      vitest:
+        patterns:
+          - vitest
+          - "@vitest/*"
+        update-types:
+          - minor
+          - patch
+      playwright:
+        patterns:
+          - playwright*
+          - "@playwright/*"
+        update-types:
+          - minor
+          - patch
+      lint:
+        patterns:
+          - eslint*
+          - "@eslint/*"
+          - "@typescript-eslint/*"
+          - typescript-eslint
+          - prettier
+        update-types:
+          - minor
+          - patch
+      build-tools:
+        patterns:
+          - vite
+          - "@vitejs/*"
+          - rollup
+          - esbuild
+          - postcss*
+          - tailwindcss*
+        update-types:
+          - minor
+          - patch
+      development:
+        dependency-type: development
+        update-types:
+          - minor
+          - patch
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: Etc/UTC
     open-pull-requests-limit: 5
+    groups:
+      codeql:
+        patterns:
+          - github/codeql-action*
+        update-types:
+          - minor
+          - patch
+      pages:
+        patterns:
+          - actions/*pages*
+        update-types:
+          - minor
+          - patch
+      actions:
+        patterns:
+          - actions/*
+        update-types:
+          - minor
+          - patch
