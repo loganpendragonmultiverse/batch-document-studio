@@ -117,3 +117,7 @@ rejected. Fully blank rows remain skipped and original row numbers stay visible.
 Regression acceptance checks all recipient PDFs and manifest identities in single
 and multipart ZIP queues, suffix/case/blank header collisions, ragged input and
 quoted commas/newlines. Preserve the full existing quality and browser gates.
+
+## Release 1.3.4
+
+Update the spreadsheet reader to read-excel-file 9.3.20 and rebuild the offline application with refreshed dependencies.

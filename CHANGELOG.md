@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.4 - 2026-12-16
+
+- Update the spreadsheet reader to read-excel-file 9.3.20 and rebuild the offline application with refreshed dependencies.
+
 ## 1.3.3 - 2026-11-16
 
 - Update PDF.js and JSZip for document previews and downloads.
