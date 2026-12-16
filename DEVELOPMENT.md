@@ -71,3 +71,7 @@ rejected. Fully blank rows remain skipped and original row numbers stay visible.
 Regression acceptance checks all recipient PDFs and manifest identities in single
 and multipart ZIP queues, suffix/case/blank header collisions, ragged input and
 quoted commas/newlines. Preserve the full existing quality and browser gates.
+
+## 1.3.4 verification
+
+Run npm run check and npm run package. Confirm the versioned ZIP and checksum match the package version.
