@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.5 - 2027-01-01
+
+- Update the XLSX reader to read-excel-file 9.3.29.
+- Update the build toolchain, including Vite 8.4.6 and the minimatch 11.0.25 override.
+- Refresh the pinned Pages upload action. Keep the application and its offline ZIP browser-only.
+
 ## 1.3.4 - 2026-12-16
 
 - Update the spreadsheet reader to read-excel-file 9.3.20 and rebuild the offline application with refreshed dependencies.

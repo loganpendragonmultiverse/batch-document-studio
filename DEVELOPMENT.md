@@ -6,7 +6,7 @@ Batch Document Studio is a clean-room, browser-only batch document generator. It
 
 ## Version 1 boundary
 
-The release accepts visual templates and first-sheet CSV/XLSX data, provides page-aware fit-capable
+The release accepts visual templates and CSV data or a selected XLSX worksheet, provides page-aware fit-capable
 text mappings, previews real rows, and exports collision-safe PDF or PNG files in a ZIP with a
 minimal manifest, preflight report, and proof sheet.
 
@@ -72,6 +72,8 @@ Regression acceptance checks all recipient PDFs and manifest identities in singl
 and multipart ZIP queues, suffix/case/blank header collisions, ragged input and
 quoted commas/newlines. Preserve the full existing quality and browser gates.
 
-## 1.3.4 verification
+## 1.3.5 verification
 
-Run npm run check and npm run package. Confirm the versioned ZIP and checksum match the package version.
+Keep the minimatch override synchronized with the lockfile. Run `npm ci` and `npm audit` first. The first worksheet may contain instructions, so include at least one workbook with recipients on its second sheet when checking an updated reader.
+
+Run `npm run check` and `npm run package`. Confirm the versioned ZIP and checksum match the package version.

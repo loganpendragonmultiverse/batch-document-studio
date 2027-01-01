@@ -74,3 +74,7 @@ rejected. Fully blank rows remain skipped and original row numbers stay visible.
 Regression acceptance checks all recipient PDFs and manifest identities in single
 and multipart ZIP queues, suffix/case/blank header collisions, ragged input and
 quoted commas/newlines. Preserve the full existing quality and browser gates.
+
+## 1.3.5 spreadsheet and package check
+
+Prepare a CSV with duplicate recipient names. Build an XLSX file with unrelated data on the first sheet and the CSV records on the second. Generate the batch from each source with the same settings and compare the PDF names in the downloaded ZIPs. Each run must preserve both records with the same two distinct names. Check that downloaded preflight reports exclude source filenames and recipient values. Repeat cancellation and retry from the packaged build.

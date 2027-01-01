@@ -76,7 +76,7 @@ npm run package
 
 ## Project status and maintenance
 
-Version 1.3.2 preserves recipient columns and collision-safe outputs with strict CSV admission. It retains the preflight inspector and cancellable ZIP queue, corrects PDF-template PNG text scaling, preserves explicit wrapped line breaks, and aligns the mapped-field font display with the selected local font.
+Version 1.3.5 preserves recipient columns and collision-safe outputs with strict CSV admission. It retains the preflight inspector and cancellable ZIP queue, corrects PDF-template PNG text scaling, preserves explicit wrapped line breaks, and aligns the mapped-field font display with the selected local font.
 There is no promised roadmap or release cadence. Security reports are handled according to
 [SECURITY.md](SECURITY.md); feature ideas can be discussed through GitHub Issues.
 
@@ -118,6 +118,6 @@ Regression acceptance checks all recipient PDFs and manifest identities in singl
 and multipart ZIP queues, suffix/case/blank header collisions, ragged input and
 quoted commas/newlines. Preserve the full existing quality and browser gates.
 
-## Release 1.3.4
+## Release 1.3.5
 
-Update the spreadsheet reader to read-excel-file 9.3.20 and rebuild the offline application with refreshed dependencies.
+[Download the offline ZIP and SHA-256 checksum](https://github.com/loganpendragonmultiverse/batch-document-studio/releases/tag/v1.3.5). The updated spreadsheet reader handles the worksheet you select. Use the same template and mapping for a CSV file or its matching worksheet to produce the same collision-safe filenames.
